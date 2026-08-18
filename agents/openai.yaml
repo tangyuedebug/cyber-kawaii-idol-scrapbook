@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cyber-Kawaii Idol Scrapbook"
+  short_description: "Choose a Y2K cyber-kawaii idol collage substyle and create an original solo or group poster"
+  default_prompt: "Use the Cyber-Kawaii Idol Scrapbook skill: show the nine substyles first unless one is named, then create an original solo, duo, or group Y2K idol scrapbook poster with clear relationships and distinct identities."
